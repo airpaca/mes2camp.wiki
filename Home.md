@@ -6,7 +6,7 @@ Welcome to the mes2camp wiki!
 
 Créer le dossier src/web_app/rasters et y ajouter les rasters à visualiser.
 
-Créer un mapfile mapserver pour servir les rasters dans src/web_app/
+Créer un mapfile mapserver pour servir les rasters dans src/web_app/ Cf. [Exemple](https://github.com/rhum1s/mes2camp/wiki/Mapserver-mapfile-example )
 
 Modifier la fonction get_raster_layers() avec le bon mapfile et les bons noms de couches.
 
