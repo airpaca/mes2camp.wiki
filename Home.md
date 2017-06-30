@@ -1,5 +1,15 @@
 Welcome to the mes2camp wiki!
 
+# Installation
+
+## Visualisation des rasters AZUR
+
+Créer le dossier src/web_app/rasters et y ajouter les rasters à visualiser.
+
+Créer un mapfile mapserver pour servir les rasters dans src/web_app/
+
+Modifier la fonction get_raster_layers() avec le bon mapfile et les bons noms de couches.
+
 # Copier les librairies d'un dossier éxistant
 ```bash
 cd src/web_app/
